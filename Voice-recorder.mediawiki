@@ -1,0 +1,1 @@
+So the recorder is used to record your voice it's coded in binary format it requires mic and extension permission to record mic and decode audio so you can hear 
